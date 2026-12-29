@@ -1,0 +1,6 @@
+{
+  "name": "Nhắc Hạn",
+  "description": "Ứng dụng quản lý hạn nộp bài tập offline cho sinh viên với cảnh báo màu theo mức độ gấp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

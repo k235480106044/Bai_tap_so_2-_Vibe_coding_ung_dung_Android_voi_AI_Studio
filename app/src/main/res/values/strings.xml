@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Nhắc Hạn</string>
+    <string name="app_subtitle_pending">%1$d bài tập chưa xong</string>
+    <string name="app_subtitle_empty">Quản lý hạn nộp bài tập</string>
+    <string name="app_subtitle_all_done">Đã hoàn thành tất cả</string>
+
+    <string name="action_add_assignment">Thêm bài tập</string>
+    <string name="action_save_changes">Lưu thay đổi</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_search">Tìm kiếm</string>
+    <string name="action_close_search">Đóng tìm kiếm</string>
+    <string name="action_clear_search">Xóa từ khóa</string>
+    <string name="action_toggle_theme">Đổi giao diện sáng/tối</string>
+    <string name="action_edit">Sửa bài tập</string>
+    <string name="action_confirm_delete">Xóa bài tập</string>
+
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_pending">Chưa xong</string>
+    <string name="filter_completed">Đã xong</string>
+
+    <string name="summary_urgent">Gấp / Quá hạn</string>
+    <string name="summary_soon">Dưới 3 ngày</string>
+    <string name="summary_done">Đã xong</string>
+
+    <string name="search_placeholder">Tìm theo tên bài tập hoặc môn học…</string>
+
+    <string name="sheet_title_add">Thêm bài tập mới</string>
+    <string name="sheet_title_edit">Chỉnh sửa bài tập</string>
+    <string name="field_title_label">Tên bài tập *</string>
+    <string name="field_title_placeholder">VD: Báo cáo thực hành Chương 3</string>
+    <string name="field_subject_label">Môn học *</string>
+    <string name="field_subject_placeholder">VD: Lập trình Android</string>
+    <string name="field_due_section">Hạn nộp</string>
+    <string name="field_date_label">Ngày nộp</string>
+    <string name="field_time_label">Giờ nộp</string>
+    <string name="field_note_label">Ghi chú</string>
+    <string name="field_note_placeholder">Link nộp bài, yêu cầu định dạng, lưu ý…</string>
+    <string name="quick_pick_label">Chọn nhanh</string>
+    <string name="quick_today">Hôm nay</string>
+    <string name="quick_tomorrow">Ngày mai</string>
+    <string name="quick_plus_3">+3 ngày</string>
+    <string name="quick_plus_7">+7 ngày</string>
+    <string name="recent_subjects_label">Môn đã thêm</string>
+
+    <string name="error_title_required">Vui lòng nhập tên bài tập</string>
+    <string name="error_subject_required">Vui lòng nhập tên môn học</string>
+
+    <string name="dialog_delete_title">Xác nhận xóa bài tập</string>
+    <string name="dialog_delete_message">Bạn có chắc muốn xóa \"%1$s\"? Bạn vẫn có thể hoàn tác ngay sau khi xóa.</string>
+    <string name="dialog_date_title">Chọn ngày nộp</string>
+    <string name="dialog_time_title">Chọn giờ nộp</string>
+    <string name="dialog_ok">Xác nhận</string>
+
+    <string name="theme_mode_system">Theo hệ thống</string>
+    <string name="theme_mode_light">Giao diện sáng</string>
+    <string name="theme_mode_dark">Giao diện tối</string>
+
+    <string name="snackbar_added">Đã thêm bài tập mới</string>
+    <string name="snackbar_updated">Đã cập nhật bài tập</string>
+    <string name="snackbar_deleted">Đã xóa \"%1$s\"</string>
+    <string name="snackbar_completed">Đã đánh dấu hoàn thành</string>
+    <string name="snackbar_reopened">Đã chuyển về chưa xong</string>
+
+    <string name="empty_all_title">Chưa có bài tập nào</string>
+    <string name="empty_all_subtitle">Thêm bài tập đầu tiên để theo dõi hạn nộp và không bỏ lỡ deadline.</string>
+    <string name="empty_pending_title">Tuyệt vời, không còn bài tồn!</string>
+    <string name="empty_pending_subtitle">Tất cả bài tập hiện tại đã hoàn thành. Hãy nghỉ ngơi hoặc thêm bài mới.</string>
+    <string name="empty_completed_title">Chưa có bài nào hoàn thành</string>
+    <string name="empty_completed_subtitle">Đánh dấu hoàn thành các bài đã nộp để xem lại tại đây.</string>
+    <string name="empty_search_title">Không tìm thấy kết quả</string>
+    <string name="empty_search_subtitle">Thử tìm với từ khóa tên bài tập hoặc môn học khác.</string>
+
+    <string name="cd_empty_illustration">Minh họa bàn học gọn gàng</string>
+    <string name="cd_mark_complete">Đánh dấu đã hoàn thành</string>
+    <string name="cd_mark_incomplete">Đánh dấu chưa hoàn thành</string>
+    <string name="cd_delete_assignment">Xóa bài tập %1$s</string>
+</resources>
